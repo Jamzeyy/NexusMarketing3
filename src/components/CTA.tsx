@@ -19,7 +19,7 @@ export default function CTA() {
             Ready to <span className="text-primary-turquoise glow-text">Elevate</span> Your Brand?
           </h2>
           <p className="text-gray-400 text-lg mb-12 max-w-2xl mx-auto">
-            Let's discuss how we can help you achieve your digital marketing goals and drive real results for your business.
+            Let&apos;s discuss how we can help you achieve your digital marketing goals and drive real results for your business.
           </p>
 
           <motion.button

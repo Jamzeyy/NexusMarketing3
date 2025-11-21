@@ -76,7 +76,7 @@ export default function SurveyForm() {
           Thank You!
         </h3>
         <p className="text-gray-300 text-lg">
-          We've received your information and will contact you shortly to discuss how we can help elevate your digital presence.
+          We&apos;ve received your information and will contact you shortly to discuss how we can help elevate your digital presence.
         </p>
       </motion.div>
     );
@@ -90,7 +90,7 @@ export default function SurveyForm() {
     >
       <div className="mb-8 text-center">
         <h2 className="text-3xl md:text-4xl font-bold mb-3">
-          <span className="text-primary-turquoise glow-text font-mono">{'>'}</span> Let's Get Started
+          <span className="text-primary-turquoise glow-text font-mono">{'>'}</span> Let&apos;s Get Started
         </h2>
         <p className="text-gray-400">Tell us about your business and goals</p>
       </div>

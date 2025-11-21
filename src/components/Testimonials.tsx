@@ -44,7 +44,7 @@ export default function Testimonials() {
             <span className="text-primary-turquoise glow-text font-mono">{'>'}</span> Client Success Stories
           </h2>
           <p className="text-gray-400 text-lg">
-            Don't just take our word for it
+            Don&apos;t just take our word for it
           </p>
         </motion.div>
 
@@ -71,7 +71,7 @@ export default function Testimonials() {
               </div>
 
               <p className="text-gray-300 mb-6 leading-relaxed italic">
-                "{testimonial.content}"
+                &quot;{testimonial.content}&quot;
               </p>
 
               <div className="border-t border-primary-turquoise/20 pt-4">
